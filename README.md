@@ -1,2 +1,2 @@
 # Chrome-signin
-[Twitch](https://twitch.tv.translate.goog)
+[Twitch](https://twitch.tv)
